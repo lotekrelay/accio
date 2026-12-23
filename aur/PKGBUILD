@@ -3,11 +3,11 @@ pkgver=@PKGVER@
 pkgrel=1
 pkgdesc="Switch your ai provider credentials and configurations. accio ai!"
 arch=('x86_64')
-url="https://github.com/nickheyer/accio"
+url="https://github.com/lotekrelay/accio"
 license=('MIT')
 provides=('accio')
 conflicts=('accio')
-source=("accio-${pkgver}-x86_64-linux.tar.gz::https://github.com/nickheyer/accio/releases/download/v${pkgver}/accio-${pkgver}-x86_64-linux.tar.gz")
+source=("accio-${pkgver}-x86_64-linux.tar.gz::https://github.com/lotekrelay/accio/releases/download/v${pkgver}/accio-${pkgver}-x86_64-linux.tar.gz")
 sha256sums=('SKIP')
 
 package() {

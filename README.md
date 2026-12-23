@@ -25,7 +25,7 @@ EZ ai credentials/config switcheroo. No slop features, no dashboard, just accio 
 With cargo (any os):
 
 ```sh
-cargo install --git https://github.com/nickheyer/accio accio
+cargo install --git https://github.com/lotekrelay/accio accio
 ```
 
 On Arch:
